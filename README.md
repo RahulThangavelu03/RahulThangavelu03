@@ -44,3 +44,4 @@ A React-based e-commerce application with product listings and cart functionalit
 ## 📫 Contact
 
 - GitHub: https://github.com/RahulThangavelu03
+- email - rahulthangavelu@gmail.com
