@@ -6,7 +6,7 @@ I'm a Web Developer and Frontend Developer (React) passionate about building cle
 
 ## 💻 Skills
 
-- Frontend: React.js, JavaScript (ES6), HTML5, CSS3
+- Frontend: React.js, JavaScript (ES6),Typescript HTML5, CSS3 ,Material UI,Tailwind
 - Backend: Node.js, Express.js
 - Database: MongoDB
 - MERN Stack
