@@ -21,8 +21,8 @@ I'm a Web Developer and Frontend Developer (React) passionate about building cle
 ### 📊 Finance Dashboard
 A responsive finance dashboard built with React for visualizing financial metrics.
 
-🔗 Live Demo: https://financedashhboard.netlify.app/  
-🔗 GitHub Repo: https://github.com/RahulThangavelu03/FinanceDashboard
+🔗 Live Demo:  https://financedashboarrdd.netlify.app/
+🔗 GitHub Repo: https:  https://github.com/RahulThangavelu03/FinanceDashboard
 
 ---
 
